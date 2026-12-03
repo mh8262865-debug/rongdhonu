@@ -312,3 +312,78 @@
 </div>
 </body>
 </html>
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>রংধনু ক্রিয়েটিভ স্টুডিও</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;font-family:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;color:#1B1534;background:#FBFAFF}
+a{text-decoration:none;color:inherit}
+a:hover{opacity:.88}
+a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #1B1534;box-shadow:0 0 0 6px #FFFFFF}
+</style>
+</head>
+<body>
+<div style="display: flex; flex-direction: column; background: #FBFAFF; color: #1B1534">
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 20px 32px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="display: flex; gap: 4px">
+<span style="width: 12px; height: 12px; border-radius: 50%; background: #D81B72"></span>
+<span style="width: 12px; height: 12px; border-radius: 50%; background: #FF8A00"></span>
+<span style="width: 12px; height: 12px; border-radius: 50%; background: #00B8A9"></span>
+</span>
+<span style="font-family: 'Baloo Da 2', 'Hind Siliguri', sans-serif; font-weight: 800; font-size: 28px; line-height: 1.5; color: #1B1534">রংধনু</span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-weight: 600; font-size: 17px">
+<a href="#services" style="color: #1B1534">সেবা · Services</a>
+<a href="#packages" style="color: #1B1534">প্যাকেজ · Packages</a>
+<a href="#process" style="color: #1B1534">কাজের ধাপ · Process</a>
+<a href="#tools" style="color: #1B1534">টুলস · Tools</a>
+<a href="#contact" style="color: #FFFFFF; background: #D81B72; padding: 12px 22px; border-radius: 999px; min-height: 20px">যোগাযোগ · Contact</a>
+</nav>
+</header>
+<section id="top" style="padding: 8px 32px 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px; background: #5B3FE0; border-radius: 36px; padding: 56px 56px; overflow: hidden">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<span style="align-self: flex-start; background: #FFC800; color: #1B1534; font-weight: 700; font-size: 16px; padding: 8px 18px; border-radius: 999px">ক্রিয়েটিভ স্টুডিও · Creative Studio</span>
+<h1 style="margin: 0; font-family: 'Baloo Da 2', 'Hind Siliguri', sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 60px); line-height: 1.4; color: #FFFFFF">আপনার ব্র্যান্ডকে দিন সাত রঙের প্রাণ</h1>
+<p style="margin: 0; font-family: 'Baloo Da 2', 'Hind Siliguri', sans-serif; font-weight: 700; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.4; color: #FFC800">Give your brand a splash of colour.</p>
+<p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.75; color: #EDE9FF">লোগো, ওয়েবসাইট আর সোশ্যাল মিডিয়া ডিজাইন, সবকিছু এক ছাদের নিচে। We design logos, websites and social content that people notice and remember.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
+<a href="#contact" style="background: #FFC800; color: #1B1534; font-weight: 700; font-size: 18px; padding: 16px 30px; border-radius: 999px">প্রজেক্ট শুরু করুন · Start a project</a>
+<a href="#services" style="color: #FFFFFF; font-weight: 700; font-size: 18px; padding: 14px 28px; border-radius: 999px; border: 2px solid #FFFFFF">সেবাগুলো দেখুন · Services</a>
+</div>
+</div>
+<div aria-hidden="true" style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
+<div style="position: relative; width: 100%; max-width: 440px; aspect-ratio: 1 / 1">
+<div style="position: absolute; left: 0; top: 6%; width: 52%; aspect-ratio: 1 / 1; border-radius: 50%; background: #FFC800"></div>
+<div style="position: absolute; right: 0; top: 0; width: 40%; aspect-ratio: 2 / 1; border-radius: 999px 999px 0 0; background: #FF8A00"></div>
+<div style="position: absolute; right: 6%; top: 28%; width: 34%; aspect-ratio: 1 / 1; border-radius: 26%; background: #00D1B2; transform: rotate(12deg)"></div>
+<div style="position: absolute; left: 0; bottom: 0; width: 44%; aspect-ratio: 1 / 1; border-radius: 100% 0 0 0; background: #FF4D97"></div>
+<div style="position: absolute; left: 38%; top: 46%; width: 9%; aspect-ratio: 1 / 1; border-radius: 50%; background: #FFFFFF"></div>
+<div style="position: absolute; right: 2%; bottom: 0; width: 52%; aspect-ratio: 2 / 1; display: flex; padding: 0 0 0; box-sizing: border-box">
+<div style="flex: 1; display: flex; padding: 12% 12% 0; background: #FF4D97; border-radius: 999px 999px 0 0">
+<div style="flex: 1; display: flex; padding: 14% 14% 0; background: #FFC800; border-radius: 999px 999px 0 0">
+<div style="flex: 1; display: flex; padding: 18% 18% 0; background: #00D1B2; border-radius: 999px 999px 0 0">
+<div style="flex: 1; background: #5B3FE0; border-radius: 999px 999px 0 0"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div aria-hidden="true" style="display: flex; height: 10px; margin: 8px 32px 0; border-radius: 999px; overflow: hidden">
+<div style="flex: 1; background: #E5383B"></div>
+<div style="flex: 1; background: #FF8A00"></div>
+<div style="flex: 1; background: #FFC800"></div>
+<div style="flex: 1; background: #2BB673"></div>
+<div style="flex: 1; background: #1E90FF"></div>
+<div style="flex:
